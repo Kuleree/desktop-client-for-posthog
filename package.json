@@ -1,0 +1,43 @@
+{
+  "name": "posthog-desktop",
+  "productName": "PostHog",
+  "version": "1.0.0",
+  "description": "Desktop wrapper for PostHog EU (https://eu.posthog.com)",
+  "main": "main.js",
+  "author": "PostHog Desktop",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win",
+    "dist:portable": "electron-builder --win portable"
+  },
+  "build": {
+    "appId": "com.local.posthog-desktop",
+    "productName": "PostHog",
+    "files": [
+      "main.js",
+      "package.json"
+    ],
+    "directories": {
+      "output": "dist"
+    },
+    "win": {
+      "target": [
+        "nsis",
+        "portable"
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true
+    },
+    "portable": {
+      "artifactName": "PostHog-${version}-portable.exe"
+    }
+  },
+  "devDependencies": {
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0"
+  }
+}
