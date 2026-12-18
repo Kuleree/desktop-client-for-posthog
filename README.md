@@ -1,6 +1,5 @@
 # Desktop client for PostHog
-
-An unofficial Electron desktop wrapper for [PostHog EU Cloud](https://eu.posthog.com). Not affiliated with or endorsed by PostHog.
+An unofficial Electron desktop wrapper for [PostHog](https://eu.posthog.com). Not affiliated with or endorsed by PostHog.
 
 ## Features
 
